@@ -1,0 +1,145 @@
+/* ===== Global Reset ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* ===== Loading State ===== */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 1.2rem;
+  color: #6366f1;
+}
+
+/* ===== Header ===== */
+.header {
+  background: #1e293b;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { font-size: 1.5rem; font-weight: 800; color: #818cf8; }
+.subtitle { font-size: 0.85rem; color: #94a3b8; margin-left: 0.5rem; }
+
+/* ===== Main Layout ===== */
+.main { padding: 2rem; max-width: 1200px; margin: 0 auto; }
+.page-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem; }
+
+/* ===== Stats Cards ===== */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.stat-icon { font-size: 2rem; }
+.stat-title { font-size: 0.8rem; color: #64748b; margin-bottom: 0.25rem; }
+.stat-count { font-size: 2rem; font-weight: 800; }
+
+/* ===== Card ===== */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+.card h3 { margin-bottom: 1rem; font-size: 1.1rem; }
+
+/* ===== Filter Row ===== */
+.filter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.teacher-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: #f8fafc;
+}
+
+/* ===== Table ===== */
+.teacher-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+.teacher-table th {
+  text-align: left;
+  padding: 0.75rem;
+  background: #f1f5f9;
+  font-weight: 600;
+  color: #475569;
+}
+.teacher-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+.teacher-table tr:hover td { background: #fafafa; }
+
+/* ===== Buttons ===== */
+.view-btn {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.view-btn:hover { background: #4f46e5; }
+
+.back-btn {
+  background: none;
+  border: 1px solid #e2e8f0;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+.back-btn:hover { background: #f1f5f9; }
+
+/* ===== Teacher Detail ===== */
+.detail-meta { color: #64748b; font-size: 0.85rem; margin: 0.25rem 0 1rem; }
+.detail-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.detail-stat {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.detail-stat span { font-size: 0.8rem; color: #64748b; }
+.detail-stat strong { font-size: 1.5rem; font-weight: 700; color: #6366f1; }
+.teacher-detail h4 { margin-bottom: 0.75rem; }
